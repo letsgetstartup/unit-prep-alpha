@@ -1,0 +1,19 @@
+version: "3.9"
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      - UPA_DB_PATH=/data/unit_prep_alpha.db
+      - UPA_STATIC_DIR=/app/app/static
+      - ALLOWED_ORIGINS=http://localhost:8080,http://127.0.0.1:8080
+    volumes:
+      - upa-data:/data
+    restart: unless-stopped
+
+volumes:
+  upa-data:

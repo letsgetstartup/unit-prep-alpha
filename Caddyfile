@@ -1,0 +1,23 @@
+# Caddy reverse proxy configuration for production
+# Replace unitprepalpha.com with your actual domain
+
+unitprepalpha.com {
+    reverse_proxy localhost:8080
+
+    header {
+        -Server
+        Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+    }
+
+    encode gzip zstd
+
+    @static path /static/*
+    handle @static {
+        header Cache-Control "public, max-age=86400, immutable"
+    }
+
+    log {
+        output file /var/log/caddy/upa-access.log
+        format json
+    }
+}

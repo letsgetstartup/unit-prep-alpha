@@ -1,0 +1,162 @@
+:root {
+  --bg: #051207;
+  --surface: #0b1a0e;
+  --surface-2: #112416;
+  --text: #ecf2eb;
+  --muted: #b0bab3;
+  --primary: #5ee818;
+  --danger: #ff6b6f;
+  --focus-ring: #5ee818;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #0b240f, var(--bg) 45%);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .ring { background: var(--surface-2) !important; }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  :root {
+    --muted: #d4ddd6;
+    --primary: #7fff00;
+  }
+}
+
+/* Focus visibility for keyboard navigation */
+*:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Skip to content link (screen reader + keyboard) */
+.skip-link {
+  position: absolute; top: -100%; left: 0; z-index: 1000;
+  background: var(--primary); color: #001300; padding: 10px 20px;
+  font-weight: 700; text-decoration: none; border-radius: 0 0 8px 0;
+}
+.skip-link:focus { top: 0; }
+.app-shell { max-width: 460px; margin: 0 auto; min-height: 100vh; padding-bottom: 72px; }
+.panel { display: none; padding: 20px 16px 100px; }
+.panel.active { display: block; }
+h1 { margin: 0 0 12px; font-size: 2rem; }
+.card {
+  background: linear-gradient(180deg, rgba(82,212,17,.1), rgba(9,26,12,.95));
+  border: 1px solid rgba(82,212,17,.28);
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+input, select {
+  width: 100%; padding: 12px; border-radius: 12px; border: 1px solid #25402a;
+  background: #081108; color: var(--text); margin-top: 6px;
+}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.btn {
+  width: 100%; border: none; border-radius: 12px; padding: 14px; margin-top: 10px;
+  background: var(--primary); color: #001300; font-weight: 800; letter-spacing: .06em;
+  cursor: pointer; min-height: 44px; font-size: 1rem;
+}
+.btn:hover { opacity: 0.9; }
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.subtle { color: var(--muted); font-size: .9rem; }
+.mission-title { font-size: 1.8rem; margin: 8px 0; }
+.check {
+  display: flex; align-items: center; gap: 10px; padding: 10px 0;
+  min-height: 44px; cursor: pointer;
+}
+.check input[type="checkbox"] {
+  width: 22px; height: 22px; min-width: 22px; accent-color: var(--primary);
+  cursor: pointer;
+}
+.ring {
+  width: 220px; aspect-ratio: 1;
+  margin: 10px auto; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--primary) calc(var(--score) * 1%), #1a2b1f 0%);
+}
+.ring-inner {
+  width: 170px; aspect-ratio: 1; border-radius: 50%; background: #020a04;
+  display: grid; place-items: center; font-size: 2.2rem; font-weight: 700;
+}
+.bottom-nav {
+  position: fixed; bottom: 0; left: 50%; transform: translateX(-50%);
+  width: min(460px, 100%); display: grid; grid-template-columns: repeat(3, 1fr);
+  background: #020903; border-top: 1px solid #19321d;
+}
+.bottom-nav button {
+  border: none; background: transparent; color: var(--muted); padding: 14px;
+  min-height: 48px; font-size: .9rem; cursor: pointer;
+}
+.bottom-nav button.active { color: var(--primary); font-weight: 700; }
+.bottom-nav button:focus-visible {
+  outline: 3px solid var(--focus-ring); outline-offset: -3px;
+}
+.small {font-size:.8rem;color:var(--muted)}
+
+/* Workout Player */
+.workout-active { position: relative; }
+.workout-progress-bar {
+  height: 4px; background: #1a2b1f; border-radius: 2px; margin-bottom: 12px; overflow: hidden;
+}
+.workout-progress-fill {
+  height: 100%; background: var(--primary); border-radius: 2px; transition: width 0.3s;
+}
+.workout-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 8px; font-size: .7rem;
+  font-weight: 700; letter-spacing: .06em; margin: 4px 0 8px;
+}
+.badge-warmup { background: #2a3a15; color: #b8d96e; }
+.badge-main { background: #1a3520; color: var(--primary); }
+.badge-cooldown { background: #152a2a; color: #6ed9c9; }
+.timer-display {
+  font-size: 3.5rem; font-weight: 800; text-align: center; margin: 16px 0 8px;
+  font-variant-numeric: tabular-nums; letter-spacing: .04em;
+}
+.timer-done { color: var(--primary); animation: pulse 1s infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.5} }
+.timer-controls { display: flex; gap: 10px; justify-content: center; margin: 8px 0; }
+.btn-sm { padding: 10px 20px; font-size: .85rem; }
+.btn-outline {
+  background: transparent; border: 1px solid var(--primary); color: var(--primary);
+}
+.pace-calc { margin-top: 12px; }
+.rpe-selector { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: 10px 0; }
+.rpe-btn {
+  width: 44px; height: 44px; border-radius: 50%; border: 2px solid #25402a;
+  background: transparent; color: var(--text); font-weight: 700; cursor: pointer;
+  transition: all 0.15s; font-size: 1rem;
+}
+.rpe-btn:hover { border-color: var(--primary); }
+.rpe-active { background: var(--primary); color: #001300; border-color: var(--primary); }
+
+/* RTL Support — logical properties */
+[dir="rtl"] .check { direction: rtl; }
+[dir="rtl"] .bottom-nav { direction: rtl; }
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] p, [dir="rtl"] label {
+  text-align: start;
+}
+
+/* PWA Install Banner */
+.install-banner {
+  position: fixed; bottom: 72px; left: 50%; transform: translateX(-50%);
+  width: min(440px, calc(100% - 20px)); background: var(--surface);
+  border: 1px solid rgba(82,212,17,.3); border-radius: 16px;
+  padding: 14px; display: flex; align-items: center; gap: 10px;
+  z-index: 100;
+}
+.install-banner p { margin: 0; flex: 1; font-size: .85rem; }

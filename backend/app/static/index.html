@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#52d411" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Unit Prep Alpha</title>
+    <link rel="manifest" href="/static/manifest.json" />
+    <link rel="icon" href="/static/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/static/icons/icon-192.png" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <main class="app-shell" id="main-content" role="main">
+      <section id="onboarding" class="panel active" role="tabpanel" aria-label="Profile"></section>
+      <section id="command-center" class="panel" role="tabpanel" aria-label="Command Center"></section>
+      <section id="workout-player" class="panel" role="tabpanel" aria-label="Workout Player"></section>
+      <section id="readiness" class="panel" role="tabpanel" aria-label="Readiness"></section>
+      <nav class="bottom-nav" role="tablist" aria-label="Main navigation">
+        <button data-tab="onboarding" class="active" role="tab" aria-selected="true" aria-controls="onboarding">Profile</button>
+        <button data-tab="command-center" role="tab" aria-selected="false" aria-controls="command-center">Command</button>
+        <button data-tab="readiness" role="tab" aria-selected="false" aria-controls="readiness">Readiness</button>
+      </nav>
+    </main>
+    <div id="install-prompt" style="display:none" class="install-banner">
+      <p>Install Unit Prep Alpha for the best experience</p>
+      <button class="btn btn-sm" id="install-btn">Install</button>
+      <button class="btn btn-sm btn-outline" id="install-dismiss">Later</button>
+    </div>
+    <script src="/static/i18n.js" defer></script>
+    <script src="/static/workout-player.js" defer></script>
+    <script src="/static/app.js" defer></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("/static/sw.js").catch(() => {});
+      }
+      let deferredPrompt;
+      window.addEventListener("beforeinstallprompt", (e) => {
+        e.preventDefault();
+        deferredPrompt = e;
+        document.getElementById("install-prompt").style.display = "flex";
+      });
+      document.addEventListener("click", (e) => {
+        if (e.target.id === "install-btn" && deferredPrompt) {
+          deferredPrompt.prompt();
+          deferredPrompt.userChoice.then(() => {
+            deferredPrompt = null;
+            document.getElementById("install-prompt").style.display = "none";
+          });
+        }
+        if (e.target.id === "install-dismiss") {
+          document.getElementById("install-prompt").style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

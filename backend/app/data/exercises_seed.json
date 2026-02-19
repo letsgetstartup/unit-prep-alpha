@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Push-ups (strict)",
+    "category": "strength",
+    "muscle_groups": "chest, triceps, core",
+    "cues": "Hands shoulder-width, full range of motion, chest touches ground",
+    "common_mistakes": "Sagging hips, flared elbows, partial range",
+    "safety_notes": "Modify to knees if shoulder pain. Avoid if acute shoulder injury."
+  },
+  {
+    "name": "Pull-ups (dead hang, strict)",
+    "category": "strength",
+    "muscle_groups": "back, biceps, forearms",
+    "cues": "Full dead hang start, chin over bar, controlled descent",
+    "common_mistakes": "Kipping, partial range, too-wide grip",
+    "safety_notes": "Use assisted band if needed. Avoid sudden drops."
+  },
+  {
+    "name": "Dips",
+    "category": "strength",
+    "muscle_groups": "chest, triceps, shoulders",
+    "cues": "Lower until upper arm parallel, controlled tempo",
+    "common_mistakes": "Excessive forward lean, bouncing at bottom",
+    "safety_notes": "Skip if shoulder pain. Use bench variation for beginners."
+  },
+  {
+    "name": "Plank Hold",
+    "category": "core",
+    "muscle_groups": "core, shoulders",
+    "cues": "Straight line from head to heels, engage glutes and core",
+    "common_mistakes": "Sagging hips, elevated hips, holding breath",
+    "safety_notes": "Modify to knees if lower back discomfort."
+  },
+  {
+    "name": "Farmer's Carry",
+    "category": "strength",
+    "muscle_groups": "grip, core, traps, legs",
+    "cues": "Neutral spine, shoulders down, even stride",
+    "common_mistakes": "Leaning to one side, rushing, rounded shoulders",
+    "safety_notes": "Start light. Avoid if acute lower back pain."
+  },
+  {
+    "name": "Low Crawl (30m)",
+    "category": "field",
+    "muscle_groups": "full body, core, shoulders",
+    "cues": "Stay low, opposite arm-leg coordination, breathe steadily",
+    "common_mistakes": "Rising too high, holding breath, poor arm-leg sync",
+    "safety_notes": "Wear gloves on rough surfaces. Avoid on wet or slippery ground."
+  },
+  {
+    "name": "Shuttle Runs (10-20-30m)",
+    "category": "speed",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Low turns, drive out of turns, sprint through each line",
+    "common_mistakes": "Slowing before the line, standing tall in turns",
+    "safety_notes": "Warm up thoroughly. Avoid on slippery surfaces."
+  },
+  {
+    "name": "Hill Repeats",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular, glutes",
+    "cues": "Lean slightly forward, drive knees, maintain cadence",
+    "common_mistakes": "Overstriding, looking down, too fast start",
+    "safety_notes": "Ensure safe footing. Walk back recovery."
+  },
+  {
+    "name": "Interval Run (800m)",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Even pace first 400m, push second 400m, controlled breathing",
+    "common_mistakes": "Going out too fast, stopping between intervals",
+    "safety_notes": "Stop if sharp pain. Adequate warm-up required."
+  },
+  {
+    "name": "Interval Run (400m)",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Fast start, maintain form, relax shoulders",
+    "common_mistakes": "Tightening up, poor arm swing",
+    "safety_notes": "Stop if sharp pain. Full recovery between sets."
+  },
+  {
+    "name": "Interval Run (200m)",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Explosive start, drive arms, stay relaxed through finish",
+    "common_mistakes": "Tightening shoulders, slowing final 50m",
+    "safety_notes": "Full warm-up with strides before sprints."
+  },
+  {
+    "name": "Tempo Run",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Comfortably hard pace, steady breathing, even splits",
+    "common_mistakes": "Starting too fast, inconsistent pace",
+    "safety_notes": "Stay hydrated. Reduce pace in heat."
+  },
+  {
+    "name": "Long Run (progressive)",
+    "category": "running",
+    "muscle_groups": "legs, cardiovascular",
+    "cues": "Start easy, increase pace every 10 minutes, finish strong",
+    "common_mistakes": "Starting too fast, skipping hydration",
+    "safety_notes": "Carry water for runs over 45 minutes."
+  },
+  {
+    "name": "Freestyle Swim (technique)",
+    "category": "swim",
+    "muscle_groups": "full body, shoulders, core",
+    "cues": "Long strokes, bilateral breathing, streamlined body position",
+    "common_mistakes": "Head too high, crossing over, scissor kick",
+    "safety_notes": "Supervised environment only. No breath-hold drills."
+  },
+  {
+    "name": "Treading Water",
+    "category": "swim",
+    "muscle_groups": "legs, core, shoulders",
+    "cues": "Eggbeater kick, hands sculling, head above water",
+    "common_mistakes": "Wasting energy with arms, panic breathing",
+    "safety_notes": "Supervised only. Start in shallow end. Stop if fatigued."
+  },
+  {
+    "name": "Swim Intervals (100m)",
+    "category": "swim",
+    "muscle_groups": "full body, cardiovascular",
+    "cues": "Push off wall, maintain stroke count, flip turn if able",
+    "common_mistakes": "Gliding too long, inconsistent pace",
+    "safety_notes": "Supervised environment only. Adequate rest between sets."
+  },
+  {
+    "name": "Bodyweight Squats",
+    "category": "strength",
+    "muscle_groups": "legs, glutes, core",
+    "cues": "Feet shoulder-width, depth below parallel, chest up",
+    "common_mistakes": "Knees caving, heels rising, rounding back",
+    "safety_notes": "Modify depth if knee pain."
+  },
+  {
+    "name": "Burpees",
+    "category": "conditioning",
+    "muscle_groups": "full body, cardiovascular",
+    "cues": "Chest to ground, explosive jump, clap overhead",
+    "common_mistakes": "Skipping chest-to-ground, poor landing",
+    "safety_notes": "Modify to no-jump if knee issues."
+  },
+  {
+    "name": "Mountain Climbers",
+    "category": "conditioning",
+    "muscle_groups": "core, shoulders, hip flexors",
+    "cues": "High plank position, drive knees to chest, fast tempo",
+    "common_mistakes": "Hips too high, slow tempo, bouncing",
+    "safety_notes": "Maintain neutral spine throughout."
+  },
+  {
+    "name": "Sandbag Carry",
+    "category": "field",
+    "muscle_groups": "full body, grip, core",
+    "cues": "Bear hug grip, neutral spine, steady pace",
+    "common_mistakes": "Rounding back, holding too low, rushing",
+    "safety_notes": "Start with manageable weight. Avoid if back pain."
+  },
+  {
+    "name": "Dynamic Stretching Routine",
+    "category": "warmup",
+    "muscle_groups": "full body",
+    "cues": "Leg swings, arm circles, hip rotations, walking lunges",
+    "common_mistakes": "Bouncing, rushing, skipping muscle groups",
+    "safety_notes": "Gentle range of motion. Increase gradually."
+  },
+  {
+    "name": "Foam Rolling",
+    "category": "recovery",
+    "muscle_groups": "full body",
+    "cues": "Slow rolls, pause on tender spots, breathe deeply",
+    "common_mistakes": "Rolling too fast, rolling directly on joints",
+    "safety_notes": "Avoid rolling on bony areas and acute injuries."
+  },
+  {
+    "name": "Static Stretching Cooldown",
+    "category": "recovery",
+    "muscle_groups": "full body",
+    "cues": "Hold 30 seconds each, breathe into stretch, no bouncing",
+    "common_mistakes": "Bouncing, holding breath, overstretching",
+    "safety_notes": "Only after warm muscles. Gentle pressure only."
+  },
+  {
+    "name": "Cognitive Decision Drill",
+    "category": "cognitive",
+    "muscle_groups": "mental",
+    "cues": "Prioritize 4 tasks under time pressure, communicate decisions",
+    "common_mistakes": "Overthinking, not committing to decisions",
+    "safety_notes": "Designed for post-workout mental training only."
+  }
+]
